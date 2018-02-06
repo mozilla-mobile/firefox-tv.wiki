@@ -1,0 +1,7 @@
+# Overview
+Firefox TV follows a 2-week sprint cycle.
+
+## Triage - Weekly
+[Triage list](https://github.com/mozilla-mobile/firefox-tv/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+-label%3AP1+-label%3AP2+-label%3AP3)
+
+## Sprint Planning / Bug Grooming - Weekly
