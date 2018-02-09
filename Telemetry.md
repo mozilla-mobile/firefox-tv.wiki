@@ -14,7 +14,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 | Setting                  | Key                             | Value
 |--------------------------|---------------------------------|----------------------
-| Turbo mode enabled?      | tracking_protection_enabled     | **true**/false
+| Turbo mode currently enabled?      | tracking_protection_enabled     | **true**/false
 
 
 ## Events
