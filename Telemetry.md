@@ -66,51 +66,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 }
 ```
 
-### Notification
-
-| Event                                 | category | method   | object              | value      | extras  |
-|---------------------------------------|----------|----------|---------------------|------------|---------|
-| Notification clicked (Erase)          | action   | click    | notification        | erase      |         |
-| Action "Open" clicked                 | action   | click    | notification_action | open       |         |
-| Action "Erase and Open" clicked       | action   | click    | notification_action | erase_open | `tabs`* |
-
-(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
-
-```JavaScript
-{
-  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
-  "total": "5"     // Total number of open tabs
-}
-```
-
-### Downloads
-
-| Event                                       | category | method   | object              | value           |
-|---------------------------------------------|----------|----------|---------------------|-----------------|
-| Clicked "Download"                          | action   | click    | download_dialog     | download        |
-| Clicked "Cancel"                            | action   | click    | download_dialog     | cancel          |
-
-### Open Focus From Icon
-
-| Event                                       | category | method   | object              | value           |
-|---------------------------------------------|----------|----------|---------------------|-----------------|
-| Launched Focus From Icon                    | action   | click    | app_icon            | open            |
-| Resume Focus From Icon                      | action   | click    | app_icon            | resume          |
-
-### Add to Home screen
-
-| Event                                   | category | method   | object                   | value             |
-|-----------------------------------------|----------|----------|--------------------------|-------------------|
-| Clicked "Add to Home screen" in dialog  | action   | click    | add_to_homescreen_dialog | add_to_homescreen |
-| Clicked "Cancel" in dialog              | action   | click    | add_to_homescreen_dialog | cancel            |
-| Open Focus from Home screen shortcut    | action   | click    | homescreen_shortcut      | open              |
-
-### Share to Focus Event
-
-| Event                                       | category | method   | object              | value           |
-|---------------------------------------------|----------|----------|---------------------|-----------------|
-| Shared URL to Focus                         | action   | share_intent  | app            | url             |
-| Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
 
 ### Settings
 
@@ -144,15 +99,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 (*) `bool` true if successfully saved, false if validation error
 
-### Firstrun
-
-| Event                                       | category | method   | object              | value        |
-|---------------------------------------------|----------|----------|---------------------|--------------|
-| Showing a first run page                    | action   | show     | firstrun            | `page`*      |
-| Skip button pressed                         | action   | click    | firstrun            | skip         |
-| Finish button pressed                       | action   | click    | firstrun            | finish       |
-
-(*) Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
 
 ### SSL Errors
 
