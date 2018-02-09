@@ -37,12 +37,19 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 ### Browselane
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
+| Browselane shown                       | action   | show                  | menu       | | |
+| Browselane hidden by user *            | action   | hide                  | menu       | | |
 | Home clicked                           | action   | click                 | menu       | home   | |
 | Settings clicked                       | action   | click                 | menu       | settings | |
 | Browser: back clicked                  | action   | click                 | menu       | back   | |
 | Browser: forward clicked               | action   | click                 | menu       | forward | |
 | Browser: refresh clicked               | action   | click                 | menu       | refresh | |
 
+(*) For browselane hidden, we only capture cases where the user closes the browselane themselves:
+- Controller menu button is pressed
+- Controller back button is pressed
+
+e.g. we don't log an event when the browselane is closed automatically after "Home" is selected.
 
 ### Browsing
 
