@@ -57,16 +57,36 @@ e.g. we don't log an event when the browselane is closed automatically after "Ho
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| Remote: back pressed *                 | action   | page                  | browser    | back   | `back`*    |
+| URL start loading (via url bar)        | action   | type_url              | search_bar |        | `url`*     |
+| Search query start loading (via url bar)| action  | type_query            | search_bar |        | `query`*   |
+| Remote: back pressed **                | action   | page                  | browser    | back   | `back`*    |
 
-(*) This event fires only when the browser travels back in history, i.e. this event will not fire if:
+(*) `query` is a JSON map containing the url bar location:
+```js
+{
+  "source": "home"/"menu"
+}
+```
+
+(*) `url` is a JSON map containing the same map as `query` and the autocomplete details:
+```js
+{
+  // Includes "source" above
+
+  "autocomplete": true,         // Was the URL autocompleted?
+  "autocompl_src":  "default",  // Which autocomplete list was used ("default" or "custom")?  (Only present if autocomplete is true)
+  "total": 25                   // Total number of items in the used autocomplete list (Only present if autocomplete is true)
+}
+```
+
+(**) This event fires only when the browser travels back in history, i.e. this event will not fire if:
 - The browser is on the last page in history and back is pressed, returning to home/settings or closing the app
 - Back is pressed on youtube.com/tv, where we override a back with ESC in order to exit fullscreen mode
 
 (*) `back` is a JSON map containing a hard-coded "controller" string:
 ```javascript
 {
-    "source": "controller"
+  "source": "controller"
 }
 ```
 
