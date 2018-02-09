@@ -50,7 +50,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
 | Remote: back pressed *                 | action   | page                  | browser    | back   | `back`*    |
 
-(*) This event fires only when the browser travels back in history, i.e. if the browser is on the last page in history and back is pressed, returning to home/settings or closing the app, this event will not fire.
+(*) This event fires only when the browser travels back in history, i.e. this event will not fire if:
+- The browser is on the last page in history and back is pressed, returning to home/settings or closing the app
+- Back is pressed on youtube.com/tv, where we override a back with ESC in order to exit fullscreen mode
 
 (*) `back` is a JSON map containing a hard-coded "controller" string:
 ```javascript
