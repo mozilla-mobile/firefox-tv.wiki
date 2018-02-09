@@ -67,39 +67,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 ```
 
 
-### Settings
-
-| Event                          | category | method   | object                  | value | extras               |
-|--------------------------------|----------|----------|-------------------------|-------|--------------------------
-| Setting changed                | action   | change   | setting                 | <key> | `{ "to": <value> }`  
-| Autocomplete domain added      | action   | save     | autocomplete_domain     |       |                      
-| Autocomplete domain removed    | action   | remove   | autocomplete_domain     |       | `{ "total": 5 }`     
-| Autocomplete domain reordered  | action   | reorder  | autocomplete_domain     |       | `options*`           
-| Default search engine clicked  | action   | open     | search_engine_setting   |       |                      
-| Change default search engine   | action   | save     | search_engine_setting   |       | `{"source": src* }`
-| Select "Remove" engines screen | action   | remove   | search_engine_setting   |       |                      
-| Delete search engines          | remove   | remove   | remove_search_engines   |       |`{"selected": num* }`  
-| Restore bundled engines        | action   | restore  | search_engine_setting   |       |                      
-| Select "Add another engine"    | action   | show     | custom_search_engine    |       |                      
-| Save custom search engine      | action   | save     | custom_search_engine    |       | `{"success": bool* }`
-| Click "Add search engine" ℹ️   | action   | click    | search_engine_learn_more|       | 
-
-(*) `options` is a JSON map containing:
-
-```JavaScript
-{
-  "from": 5
-  "to":   2
-}
-```
-
-(*) `src` can be either `bundled` or `custom`
-
-(*) `num` number of engines selected for deletion
-
-(*) `bool` true if successfully saved, false if validation error
-
-
 ### SSL Errors
 
 | Event                                      | category | method   | object  | extras  |
