@@ -48,9 +48,16 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| Remote back pressed                    | action   | page                  | browser    | back   | `back`*     |
+| Remote: back pressed *                 | action   | page                  | browser    | back   | `back`*    |
 
-(*)
+(*) This event fires only when the browser travels back in history, i.e. if the browser is on the last page in history and back is pressed, returning to home/settings or closing the app, this event will not fire.
+
+(*) `back` is a JSON map containing a hard-coded "controller" string:
+```javascript
+{
+    "source": "controller"
+}
+```
 
 #### SSL Errors
 
