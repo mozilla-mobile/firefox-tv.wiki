@@ -48,6 +48,12 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
 
 
+### Home
+| Event                                  | category | method                | object     |
+|----------------------------------------|----------|-----------------------|------------|
+| Home tile clicked                      | action   | click                 | home_tile  |
+
+
 ### SSL Errors
 
 | Event                                      | category | method   | object  | extras  |
