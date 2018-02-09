@@ -66,26 +66,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 }
 ```
 
-### Custom Tabs
-
-| Event                     | category | method            | object               | value      | extras     |
-|---------------------------|----------|-------------------|----------------------|------------|------------|
-| Custom tab opened         | action   | intent_custom_tab | app                  |            | `options`* |
-| "Close" button clicked    | action   | click             | custom_tab_close_bu  |            | `tabs`*    |
-| "Action" button clicked   | action   | click             | custom_tab_action_bu |            |            |
-| Custom menu item selected | action   | open              | menu                 | custom_tab |            |
-
-(*) `options` is a JSON map of enabled custom tab options as requested by the third-party app, e.g. [hasToolbarColor, hasCloseButton]
-
-(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
-
-```JavaScript
-{
-  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
-  "total": "5"     // Total number of open tabs
-}
-```
-
 ### Context Menu
 
 | Event                                    | category | method      | object               | value        |
