@@ -46,25 +46,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| URL entered                            | action   | type_url              | search_bar |        | `options*` |
-| Search entered                         | action   | type_query            | search_bar |        |            |
-| Search hint clicked ("Search for ..")  | action   | select_query          | search_bar |        |            |
-| Link from third-party app              | action   | intent_url            | app        |        |            |
-| Text selection action from app         | action   | text_selection_intent | app        |        |            |
-| Long press on image / link             | action   | long_press            | browser    |        |            |
-| "Pull to refresh"                      | action   | swipe                 | browser    | reload |            |
-| Autofill popup is shown                | action   | show                  | autofill   |        |            |
-| Autofill performed                     | action   | click                 | autofill   |        |            |
-
-(*) `options` is a JSON map containing:
-
-```JavaScript
-{
-  "autocomplete": true,  // Was the URL autocompleted?
-  "source":  "default",  // Which autocomplete list was used ("default" or "custom")?  (Only present if autocomplete is true)
-  "total": 25            // Total number of items in the used autocomplete list (Only present if autocomplete is true)
-}
-```
 
 
 ### SSL Errors
