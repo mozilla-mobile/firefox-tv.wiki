@@ -28,19 +28,31 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Start session (App is in the foreground) | action   | foreground | app    |        |
 | Stop session (App is in the background)  | action   | background | app    |        |
 
+### General
+
+| Event                                  | category | method                | object     | value  | extras.    |
+|----------------------------------------|----------|-----------------------|------------|--------|------------|
+| Home: tile clicked                     | action   | click                 | home_tile  |        |            |
+
+### Browselane
+| Event                                  | category | method                | object     | value  | extras.    |
+|----------------------------------------|----------|-----------------------|------------|--------|------------|
+| Home clicked                           | action   | click                 | menu       | home   | |
+| Settings clicked                       | action   | click                 | menu       | settings | |
+| Browser: back clicked                  | action   | click                 | menu       | back   | |
+| Browser: forward clicked               | action   | click                 | menu       | forward | |
+| Browser: refresh clicked               | action   | click                 | menu       | refresh | |
+
+
 ### Browsing
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
+| Remote back pressed                    | action   | page                  | browser    | back   | `back`*     |
 
+(*)
 
-### Home
-| Event                                  | category | method                | object     |
-|----------------------------------------|----------|-----------------------|------------|
-| Home tile clicked                      | action   | click                 | home_tile  |
-
-
-### SSL Errors
+#### SSL Errors
 
 | Event                                      | category | method   | object  | extras  |
 |--------------------------------------------|----------|----------|---------|---------|
