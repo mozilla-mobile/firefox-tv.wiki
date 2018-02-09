@@ -45,6 +45,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Browser: back clicked                  | action   | click                 | menu       | back   | |
 | Browser: forward clicked               | action   | click                 | menu       | forward | |
 | Browser: refresh clicked               | action   | click                 | menu       | refresh | |
+| Turbo mode switch clicked              | action   | change                | turbo_mode | on/off (the new value) | |
 
 (*) For browselane hidden, we only capture cases where the user closes the browselane themselves:
 - Controller menu button is pressed
