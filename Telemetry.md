@@ -66,61 +66,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 }
 ```
 
-### Context Menu
-
-| Event                                    | category | method      | object               | value        |
-|------------------------------------------|----------|-------------|----------------------|--------------|
-| Context menu dismissed without selection | action   | cancel      | browser_contextmenu  |              |
-| Share Link menu item selected            | action   | share       | browser_contextmenu  | link         |
-| Copy link menu item selected             | action   | copy        | browser_contextmenu  | link         |
-| Share Image menu item selected           | action   | share       | browser_contextmenu  | image        |
-| Copy Image menu item selected            | action   | copy        | browser_contextmenu  | image        |
-| Save Image menu item selected            | action   | save        | browser_contextmenu  | image        |
-| Open link in new tab                     | action   | open        | browser_contextmenu  | tab          |
-
-### Erasing session
-
-| Event                                  | category | method      | object              | value      | extras  |
-|----------------------------------------|----------|-------------|---------------------|------------|---------|
-| Floating action button clicked         | action   | click       | erase_button        |            | `tabs`* |
-| Back button clicked: Home screen       | action   | click       | back_button         | erase_home | `tabs`* |
-| Back button clicked: Previous app      | action   | click       | back_button         | erase_app  | `tabs`* |
-| Notification clicked                   | action   | click       | notification        | erase      | `tabs`* |
-| Notification "Erase and Open" click    | action   | click       | notification_action | erase_open | `tabs`* |
-| Home screen shortcut clicked           | action   | click       | shortcut            | erase      | `tabs`* |
-| Erase history in tabs tray             | action   | click       | tabs_tray           | erase      | `tabs`* |
-| App removed by user from "recent apps" | action   | click       | recent_apps         | erase      | `tabs`* |
-
-(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
-
-```JavaScript
-{
-  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
-  "total": "5"     // Total number of open tabs
-}
-```
-
-### Menu
-
-| Event                                       | category | method   | object          | value        | extras  |
-|---------------------------------------------|----------|----------|-----------------|--------------|----------|
-| Enable/Disable content blocking for session | action   | click    | blocking_switch | true/false   |          |
-| Share URL with third-party app              | action   | share    | menu            |              |          |
-| Open default app for URL                    | action   | open     | menu            | default      |          |
-| Open Firefox                                | action   | open     | menu            | firefox      |          |
-| Open with ... (Show app chooser)            | action   | open     | menu            | selection    |          |
-| "Download Firefox" clicked (in app chooser) | action   | install  | app             | firefox      |          |
-| "What's new"                                | action   | click    | menu            | whats_new    | `state`* |
-| Reload current page                         | action   | click    | menu            | reload       |          |
-
-(*) `state` is a JSON map containing information about whether the menu item was highlighted:
-
-```JavaScript
-{
-  "highlighted":  "true" // Whether the menu item was highlighted or not
-}
-```
-
 ### Notification
 
 | Event                                 | category | method   | object              | value      | extras  |
