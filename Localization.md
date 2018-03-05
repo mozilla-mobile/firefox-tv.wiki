@@ -12,7 +12,7 @@ For converting between Android XML files and Gettext PO files (to be consumed by
 
 ## Committing new strings
 
-If you're replacing or deleting a string, you also need to **export** and then **import** strings again. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
+If you're replacing or deleting a string, you also need to **export** BEFORE you **import** strings again, otherwise, the previously deleted/changed strings will still be in the translations. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
 
 ## Localization Scripts Setup
 
