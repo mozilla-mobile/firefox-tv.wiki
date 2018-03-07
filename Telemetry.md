@@ -34,7 +34,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| Home: tile clicked                     | action   | click                 | home_tile  | bundled/custom |            |
+| Home: tile clicked                     | action   | click                 | home_tile  | bundled/custom | |
+| Home: tile removed                     | action   | remove                | home_tile  | bundled/custom | |
 | Settings: confirms clear data dialog   | action   | change                | setting    | clear_data | |
 
 ### Browser Overlay
