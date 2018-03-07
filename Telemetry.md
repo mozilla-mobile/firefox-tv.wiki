@@ -15,8 +15,8 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Setting                  | Key                             | Value
 |--------------------------|---------------------------------|----------------------
 | Turbo mode currently enabled?      | tracking_protection_enabled     | **true**/false
-| Total home tile count    | total_home_tile_count           | <int> 
-| Custom home tile count   | custom_home_tile_count          | <int>
+| Total home tile count    | total_home_tile_count           | `<int>`
+| Custom home tile count   | custom_home_tile_count          | `<int>`
 
 
 ## Events
