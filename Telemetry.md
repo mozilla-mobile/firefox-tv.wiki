@@ -37,23 +37,24 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Home: tile clicked                     | action   | click                 | home_tile  |        |            |
 | Settings: confirms clear data dialog   | action   | change                | setting    | clear_data | |
 
-### Browselane
+### Browser Overlay
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| Browselane shown                       | action   | show                  | menu       | | |
-| Browselane hidden by user *            | action   | hide                  | menu       | | |
+| Overlay shown                          | action   | show                  | menu       | | |
+| Overlay hidden by user *               | action   | hide                  | menu       | | |
 | Home clicked                           | action   | click                 | menu       | home   | |
 | Settings clicked                       | action   | click                 | menu       | settings | |
 | Browser: back clicked                  | action   | click                 | menu       | back   | |
 | Browser: forward clicked               | action   | click                 | menu       | forward | |
 | Browser: refresh clicked               | action   | click                 | menu       | refresh | |
 | Turbo mode switch clicked              | action   | change                | turbo_mode | on/off (the new value) | |
+| Pin site switch clicked                | action   | change                | pin_page   | on/off (the new value) | |
 
-(*) For browselane hidden, we only capture cases where the user closes the browselane themselves:
+(*) For overlay hidden, we only capture cases where the user closes the overlay themselves:
 - Controller menu button is pressed
 - Controller back button is pressed
 
-e.g. we don't log an event when the browselane is closed automatically after "Home" is selected.
+e.g. we don't log an event when the overlay is closed automatically after "Home" is selected.
 
 ### Browsing
 
