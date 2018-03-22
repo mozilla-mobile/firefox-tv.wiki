@@ -1,1 +1,1 @@
-Welcome to the firefox-tv wiki!
+QA Test Plan: https://wiki.mozilla.org/QA/Mobile/FirefoxTVTestPlan
