@@ -9,6 +9,8 @@ We triage un-prioritized issues every week.
 
 With an ongoing LAT (see below), this time will also be used to break up LAT bugs.
 
+Bugs are sorted into milestones and assigned priority labels. The priority labels are useful for engineers to pick up work when the milestones run out of bugs.
+
 ### Sprint Planning / Check-in - Weekly
 Check in on the current sprint/milestone, or plan the next sprint.
 
