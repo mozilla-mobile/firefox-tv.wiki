@@ -11,3 +11,6 @@ TBD on automation - import regularly
 
 ## String freeze [Wednesday #2]
 - [ ] Export strings
+
+## SUMO
+- [ ] File bug for SUMO and include screenshots for feature
