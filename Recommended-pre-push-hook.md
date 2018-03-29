@@ -6,11 +6,11 @@ forever to dig through the logs):
 #!/bin/sh
 
 ./gradlew -q \
-        testAmazonWebViewDebug \
         checkstyle \
         ktlint \
         pmd \
-        detektCheck
+        detektCheck \
+        testAmazonWebViewDebug
 
 
 # Tasks omitted because they take a long time to run:
