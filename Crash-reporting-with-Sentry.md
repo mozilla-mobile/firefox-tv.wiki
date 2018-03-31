@@ -83,8 +83,6 @@ Sentry collects basic information about the Firefox for Fire TV app.
     "client_ip": "63.245.222.193",
     "version": "1.7.2-02be9",
     "name": "sentry-java"
-},
-},
 ```
 
 ### Crash Information
