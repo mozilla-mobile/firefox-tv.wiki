@@ -56,3 +56,18 @@ Sentry collects basic information about the device the application is running on
     }
 },
 ```
+
+### Application Information
+
+Sentry collects basic information about the Firefox for Fire TV app.
+
+```
+    "app": {
+      "app_identifier": "org.mozilla.tv.firefox",
+      "app_name": "Firefox",
+      "app_start_time": "2018-03-30T16:55:03Z",
+      "app_version": "2.1",
+      "type": "app",
+      "app_build": 11
+},
+```
