@@ -139,4 +139,4 @@ java.lang.StringIndexOutOfBoundsException: Cannot create negative-length String
 ```
 
 #### Raw data dump
-In the explanations above, some redundant fields and field considered less important were omitted for brevity. To review these omissions, [this is the raw data the server receives](https://gist.github.com/mcomella/50622aef817b40a20714b8550fb19991). This is up-to-date as of March 30, 2018.
+In the explanations above, some redundant fields and field considered less important were omitted for brevity. To review these omissions, [this is an example of the raw data the server receives](https://gist.github.com/mcomella/50622aef817b40a20714b8550fb19991). This is up-to-date as of March 30, 2018.
