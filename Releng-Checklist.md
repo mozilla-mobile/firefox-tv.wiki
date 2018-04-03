@@ -14,3 +14,6 @@ TBD on automation - import regularly
 
 ## SUMO
 - [ ] File bug for SUMO and include screenshots for feature
+
+## Final builds
+- [ ] Add Sentry keys: instructions are [in the KDoc](https://github.com/mozilla-mobile/firefox-tv/blob/master/app/src/main/java/org/mozilla/focus/telemetry/SentryWrapper.kt). **If the configuration was unsuccessful, it won't be obvious ([#747](https://github.com/mozilla-mobile/firefox-tv/issues/747))!** The gradle output (see the docs) is the only way to verify the key was added, but it won't indicate if the key is invalid.
