@@ -14,6 +14,8 @@ Bugs are sorted into milestones and assigned priority labels. The priority label
 ### Sprint Planning / Check-in - Weekly
 Check in on the current sprint/milestone, or plan the next sprint.
 
+Backlog [milestone](https://github.com/mozilla-mobile/firefox-tv/milestone/11)
+
 ## Process
 
 ### Milestones
