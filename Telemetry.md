@@ -36,7 +36,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
 | Home: tile clicked                     | action   | click                 | home_tile  | bundled/custom | |
 | Home: tile removed                     | action   | remove                | home_tile  | bundled/custom | |
-| Home: unique tiles clicked per session*| aggregate| click                 | home_tile  | | `{unique_per_sess: <int>}`|
+| Home: unique tiles clicked per session*| aggregate| click                 | home_tile  | `<int>` | |
 | Settings: confirms clear data dialog   | action   | change                | setting    | clear_data | |
 
 (*) This event is sent at the end of every session.
