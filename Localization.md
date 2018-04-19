@@ -18,7 +18,7 @@ If you're replacing or deleting a string, you also need to **export** BEFORE you
 
 1. Python, Pip and Git need to be installed.  
  
-   You can optionally set up a virtualenv for running all these scripts in:  
+   Set up a virtualenv for running all these scripts in. (You'll need to have `virtualenv` installed from Brew.) 
    ```shell
    virtualenv <new_env>
    source <new_env>/bin/activate
