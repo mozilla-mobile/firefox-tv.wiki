@@ -6,7 +6,7 @@ Locale completion [status](https://pontoon.mozilla.org/projects/firefox-for-fire
 
 ---
 
-Firefox for Fire TV is getting localized on [Pontoon](https://pontoon.mozilla.org/projects/focus-for-android/).
+Firefox for Fire TV is getting localized on [Pontoon](https://pontoon.mozilla.org/projects/firefox-for-fire-tv/).
 
 For converting between Android XML files and Gettext PO files (to be consumed by Pontoon) we use a local, slightly modified version of [android2po](https://github.com/miracle2k/android2po) (See `tools/l10n/android2po`).
 
@@ -37,14 +37,14 @@ If you're replacing or deleting a string, you also need to **export** BEFORE you
 
 ## Exporting strings for translation
 
-1. You should have a fork of the [focus-android-l10n repo](https://github.com/mozilla-l10n/focus-android-l10n) in order to make a PR.
+1. You should have a fork of the [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) in order to make a PR.
  
-1. Export the string changes into a branch against the focus-android-l10n repo.
+1. Export the string changes into a branch against the firefoxtv-l10n repo.
    ```shell
    sh tools/l10n/export-strings.sh
    ```  
   
-   This will clone the l10n Focus repo into the Focus directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at `$topsrcdir/l10n-repo`, and the new branch will be of the format `export-YYYY-MM-DD`.
+   This will clone the l10n Firefox TV repo into the firefox-tv directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at `$topsrcdir/l10n-repo`, and the new branch will be of the format `export-YYYY-MM-DD`.
 
 1. Verify that the changes made to `locales/templates/app.pot` are the strings added.
 
