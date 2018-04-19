@@ -3,13 +3,13 @@ For major releases, code freeze is the second Wednesday of the sprint (**Wednesd
 
 For non-major releases, code freeze is the second Friday (**Friday #2**).
 
-## Sprint start [Monday #1]
+## Sprint start [Monday # 1]
 - [ ] Bump app version on `master` branch (versioning follows: Major-Release.Sprint.Bugfix.LAT)
 
 ## String Import
 TBD on automation - import regularly
 
-## String freeze [Wednesday #2]
+## String freeze [Wednesday # 2]
 - [ ] Export strings
 
 ## SUMO
