@@ -14,6 +14,8 @@ For converting between Android XML files and Gettext PO files (to be consumed by
 
 If you're replacing or deleting a string, you also need to **export** BEFORE you **import** strings again, otherwise, the previously deleted/changed strings will still be in the translations. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
 
+Here is the [punctuation guide](https://irccloud.mozilla.com/#!/ircs://irc1.dmz.scl3.mozilla.com:6697/%23focus) for localization - the main gotcha is to use an apostrophe `'` instead of an escaped \\`.
+
 ## Localization Scripts Setup
 
 1. Python, Pip and Git need to be installed.  
