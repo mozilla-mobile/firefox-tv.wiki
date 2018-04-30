@@ -83,3 +83,9 @@ SOON there will be a Taskcluster script to do this twice a week, but here are th
 ## Adding new locales
 
 `tools/l10n/locales.py` is the master list for the locales that will be included in the release. Usually, the locales that need to be added are already included in `ADDITIONAL_SCREENSHOT_LOCALES`, so they just need to be moved to `RELEASE_LOCALES`.
+
+## Screenshots
+
+Screenshots from the application can be produced using Fastlane and a supplied test-script. For Firefox TV, we have single common script located at firefox-tv/app/src/androidTest/java/org/mozilla/focus/screenshots/TVScreenshots.java
+
+Run with `download-build-run-locale-screenshots.sh`
