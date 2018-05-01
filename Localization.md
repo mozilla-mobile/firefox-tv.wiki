@@ -64,7 +64,9 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
 
 ## Manually importing translated strings
 
-SOON there will be a Taskcluster script to do this twice a week, but here are the instructions if you need to manually import strings.
+There are now daily automated imports from the L10N repo, so there's no need to manually import the strings anymore.
+
+However, here are the instructions if you do need to manually import strings.
 
 1. Run the import script with `sh tools/l10n/import-strings.sh`. This will update the l10n repo (or clone it if it doesn't exist) and import the strings.
 
