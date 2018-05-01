@@ -54,7 +54,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Turbo mode switch clicked              | action   | change                | turbo_mode | on/off (the new value) | |
 | Pin site switch clicked                | action   | change                | pin_page   | on/off (the new value) | |
 
-(*) For overlay hidden, we only capture cases where the user closes the overlay themselves:
+(*) **This is broken: see [#879](https://github.com/mozilla-mobile/firefox-tv/issues/879).** For overlay hidden, we only capture cases where the user closes the overlay themselves:
 - Controller menu button is pressed
 - Controller back button is pressed
 
