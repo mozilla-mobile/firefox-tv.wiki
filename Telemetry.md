@@ -46,7 +46,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
 | Overlay shown                          | action   | show                  | menu       | | |
 | Overlay hidden by user *               | action   | hide                  | menu       | | |
-| Home clicked                           | action   | click                 | menu       | home   | |
 | Settings clicked                       | action   | click                 | menu       | settings | |
 | Browser: back clicked                  | action   | click                 | menu       | back   | |
 | Browser: forward clicked               | action   | click                 | menu       | forward | |
