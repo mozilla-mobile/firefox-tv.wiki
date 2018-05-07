@@ -51,7 +51,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Pocket: tile clicked                   | action   | click                 | menu       | pocket_video_tile | |
 | Turbo mode switch clicked              | action   | change                | turbo_mode | on/off (the new value) | |
 | Pin site switch clicked                | action   | change                | pin_page   | on/off (the new value) | |
-
 | Tile clicked                           | action   | click                 | home_tile  | bundled/custom | |
 | Tile removed                           | action   | remove                | home_tile  | bundled/custom | |
 | Unique tiles clicked per session*      | aggregate| click                 | home_tile  | `<int>` | |
