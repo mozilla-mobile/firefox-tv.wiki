@@ -25,6 +25,6 @@ Backlog [milestone](https://github.com/mozilla-mobile/firefox-tv/milestone/11)
 ### Live App Testing (LAT) - when applicable
 Near the end of a sprint, we'll release a LAT build to get feedback before we release. There will be one [meta] issue to collect feedback. During triage, each comment will be read, broken up into new actionable issues, and edited to link to these new issues.
 
-The version naming follows: major.minor.bugfix.LAT
+The version naming convention follows: `major.minor.bugfix.LAT`
 
 To reduce the barrier for filing feedback (i.e. so our users won't have to curate github to provide feedback), we provide the [meta] issue. To allow prioritization and contributor assignment, we file individual issues for all actionable feedback.
