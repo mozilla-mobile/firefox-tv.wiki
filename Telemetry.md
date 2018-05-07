@@ -34,9 +34,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| Home: tile clicked                     | action   | click                 | home_tile  | bundled/custom | |
-| Home: tile removed                     | action   | remove                | home_tile  | bundled/custom | |
-| Home: unique tiles clicked per session*| aggregate| click                 | home_tile  | `<int>` | |
 | Settings: confirms clear data dialog   | action   | change                | setting    | clear_data | |
 
 (*) This event is sent at the end of every session.
@@ -52,6 +49,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Browser: refresh clicked               | action   | click                 | menu       | refresh | |
 | Turbo mode switch clicked              | action   | change                | turbo_mode | on/off (the new value) | |
 | Pin site switch clicked                | action   | change                | pin_page   | on/off (the new value) | |
+| Tile clicked                           | action   | click                 | home_tile  | bundled/custom | |
+| Tile removed                           | action   | remove                | home_tile  | bundled/custom | |
+| Unique tiles clicked per session*      | aggregate| click                 | home_tile  | `<int>` | |
 
 (*) **This is broken: see [#879](https://github.com/mozilla-mobile/firefox-tv/issues/879).** For overlay hidden, we only capture cases where the user closes the overlay themselves:
 - Controller menu button is pressed
