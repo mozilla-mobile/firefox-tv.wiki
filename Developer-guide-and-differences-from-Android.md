@@ -23,3 +23,9 @@ The device specs could come in handy when debugging (what OS version does this d
 - Some TVs maybe unable to power the Fire TV over USB because they go into standby
 - 802.1x wifi authentication is unsupported
 - Performance of the device may change if it's powered by a TV or power adapter. Via [the 3rd generation product page](https://www.amazon.com/all-new-amazon-fire-tv-4k-uhd-streaming-media-player/dp/B01N32NCPM/ref=sr_1_1): *If you are using your TV to power Fire TV instead of the included power adapter, you may experience issues with 4K content playback. We recommend using the included power supply for best performance of your device.*
+
+## Map of WebView pieces
+
+In this repo there's IWebView, FirefoxWebView, WebChromeClient, WebViewClient, IWebViewLifecycleFragment, WebViewProvider, SessionCallbackProxy, and it can be confusing how they all relate to each other. As a stop-gap, here is a rough map of how these interact with each other.
+
+![Map of Web*](https://user-images.githubusercontent.com/1082253/40087564-fe5e408c-5857-11e8-98ec-f35103ba8744.jpg)
