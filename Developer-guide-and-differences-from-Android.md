@@ -16,8 +16,7 @@ From a coding perspective, implementing basic accessibility with VoiceView is id
 Generally, you can manage accessibility in XML and will not need to add an [`AccessibilityDelegate`](https://developer.android.com/reference/android/view/View.AccessibilityDelegate). If you do, consider if what you're doing is good accessibility practice. If you still do, note that AccessibilityDelegates on Fire TV do not act anything like they do on Android. They also have minimal, and possibly inaccurate, docs and are unintuitive on both platforms: continue at your own risk! You can access [the Amazon docs here](https://developer.amazon.com/docs/fire-tv/implement-accessibility-fire-os.html) and the Android version (again this is not the same as Fire TV's) [here](https://developer.android.com/guide/topics/ui/accessibility/custom-views.html).
 
 ## Fire TV device info and gotchas
-- [Comprehensive device specs](https://developer.amazon.com/docs/fire-tv/device-specifications.html)
-- [How to identify devices + device codes](https://developer.amazon.com/docs/fire-tv/identify-amazon-fire-tv-devices.html)
+- [Amazon device reference](https://github.com/mozilla-mobile/firefox-tv/wiki/Amazon-device-reference)
 
 The device specs could come in handy when debugging (what OS version does this device run? How much RAM does it have?). Here are some additional notes:
 - Minimum supported SDK on Fire TV devices is 22
