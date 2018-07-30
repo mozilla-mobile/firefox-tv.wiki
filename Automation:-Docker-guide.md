@@ -1,1 +1,0 @@
-Please see [the equivalent article on focus-android's wiki.](https://github.com/mozilla-mobile/focus-android/wiki/Automation:-Docker-guide). Note that the image should change to `mozillamobile/firefox-tv`, rather than the focus one in the wiki.
