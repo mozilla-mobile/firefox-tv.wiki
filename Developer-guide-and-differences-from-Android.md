@@ -30,3 +30,25 @@ The device specs could come in handy when debugging (what OS version does this d
 In this repo there's IWebView, FirefoxWebView, WebChromeClient, WebViewClient, IWebViewLifecycleFragment, WebViewProvider, SessionCallbackProxy, and it can be confusing how they all relate to each other. As a stop-gap, here is a rough map of how these interact with each other.
 
 ![Map of Web*](https://user-images.githubusercontent.com/1082253/40087564-fe5e408c-5857-11e8-98ec-f35103ba8744.jpg)
+
+## Voice commands
+Some devices support voice commands:
+- Fire TV Cube: "Alexa, <command>"
+- Other devices with microphone button: press the mic button on the remote and speak your command
+
+### List of known voice commands
+Commands directly related to Firefox:
+- `Open <app>`, e.g. "Open Firefox"
+- Media playback control (AKA MediaSession)
+  - Play/pause
+  - Rewind/fast-forward <duration> <units>, e.g. "rewind 1 minute"
+  - Restart
+  - Next/previous (to move to a different item in the playlist)
+
+General device commands:
+- **Fire TV Cube only:** all Echo commands (with Show visual capabilities) and Alexa skills
+- **Fire TV Cube only:** if you issue commands with the TV off, the TV will turn on and the command will execute
+- "Turn on/off the TV" (only Cube can turn *on* TV)
+- "Show me sci-fi movies" to see search results for sci-fi movies
+- "Show movies playing near me" to see movie trailers
+- ...music commands
