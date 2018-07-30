@@ -33,7 +33,7 @@ In this repo there's IWebView, FirefoxWebView, WebChromeClient, WebViewClient, I
 
 ## Voice commands
 Some devices support voice commands:
-- Fire TV Cube: "Alexa, <command>"
+- Fire TV Cube: `Alexa, <command>`
 - Other devices with microphone button: press the mic button on the remote and speak your command
 
 ### List of known voice commands
@@ -41,7 +41,7 @@ Commands directly related to Firefox:
 - `Open <app>`, e.g. "Open Firefox"
 - Media playback control (AKA MediaSession)
   - Play/pause
-  - Rewind/fast-forward <duration> <units>, e.g. "rewind 1 minute"
+  - `Rewind/fast-forward <duration> <units>`, e.g. "rewind 1 minute"
   - Restart
   - Next/previous (to move to a different item in the playlist)
 
