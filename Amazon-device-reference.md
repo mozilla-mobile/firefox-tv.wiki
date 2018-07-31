@@ -3,6 +3,8 @@
 - [Identifying Amazon devices (in code)](https://developer.amazon.com/docs/fire-tv/identify-amazon-fire-tv-devices.html) 
 
 ## Unofficial quick reference
+(internal only) For how many of each device use Firefox, see https://sql.telemetry.mozilla.org/queries/52548#table
+
 > - Fire OS 5: Based on Android 5.1 (Lollipop, API level 22)
 > - Fire OS 6: Based on Android 7.1 (Nougat, API level 25)
 
