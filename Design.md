@@ -2,7 +2,10 @@
 
 ## Mocks with a web interface
 
-https://drive.google.com/drive/folders/1xCYfMrhszXfZoGyU8WMFu8fEP1doYkHM. Sync the Google Drive folder with [Google Drive File Stream](https://support.google.com/a/answer/7491144?hl=en) and open  `index.html` with your browser. If you can't access the folder reach out to @aminalhazwani, @shorlander, @liuche, or @mcomella.
+- Homescreen with Pocket Tile: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/homescreen-pocket-tile/index.html
+- Progress Bar: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/progress-bar/index.html
+- Placeholder Animation: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/placeholder-animation/index.html
+- Pocket Video Feed: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/pocket-video-feed/index.html
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
 
