@@ -41,11 +41,11 @@ Official command reference: https://www.amazon.com/gp/help/customer/display.html
 ### List of known voice commands
 Commands directly related to Firefox:
 - `Open <app>`, e.g. "Open Firefox"
-- Media playback control (AKA MediaSession)
+- Media playback control (AKA MediaSession; on v2.2, only Cube and 4K supported)
   - Play/pause
   - `Rewind/fast-forward <duration> <units>`, e.g. "rewind 1 minute"
   - Restart
-  - Next/previous (to move to a different item in the playlist)
+  - Next/previous (e.g. to move to a different item in the playlist; website must support "media next/previous" keyboard events, like YouTube)
 
 General device commands:
 - **Fire TV Cube only:** all Echo commands (with Show visual capabilities) and Alexa skills
