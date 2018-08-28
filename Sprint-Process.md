@@ -28,3 +28,5 @@ Near the end of a sprint, we'll release a LAT build to get feedback before we re
 The version naming convention follows: `major.minor.bugfix.LAT`
 
 To reduce the barrier for filing feedback (i.e. so our users won't have to curate github to provide feedback), we provide the [meta] issue. To allow prioritization and contributor assignment, we file individual issues for all actionable feedback.
+
+To sign up to participate in LAT on your Fire TV device, please e-mail sdaswani@mozilla.com and mcomella@mozilla.com and one of us will get you added.
