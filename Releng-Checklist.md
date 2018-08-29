@@ -13,11 +13,11 @@ For non-major releases, code freeze is the second Friday (**Friday # 2**).
 - [ ] File bug for SUMO and include screenshots for feature
 
 ## Release notes
-- [ ] If there are release notes, there must be French and German translations. Contact @bbinto for strings once code-frozen
+- [ ] Update the CHANGELOG: glance over the changelog to see if any major features are missing and add the new release header (don't forget to add the diff links at the bottom).
+- [ ] If there are release notes, there must be French and German translations. Contact @bbinto for strings once code-frozen. English strings can be inspired by the changelog.
 
 ## Final builds
 - [ ] Draft a release, following the format of previous releases for the tag and release notes. This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys).
-- [ ] Update the CHANGELOG: glance over the changelog to see if any major features are missing and add the new release header (don't forget to add the diff links at the bottom).
 
 ### Release troubleshooting
 If you need to retrigger a release build, you need to make a release tag (but you can delete the previous one).
