@@ -17,6 +17,7 @@ For non-major releases, code freeze is the second Friday (**Friday # 2**).
 
 ## Final builds
 - [ ] Draft a release, following the format of previous releases for the tag and release notes. This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys).
+- [ ] Update the CHANGELOG: glance over the changelog to see if any major features are missing and add the new release header (don't forget to add the diff links at the bottom).
 
 ### Release troubleshooting
 If you need to retrigger a release build, you need to make a release tag (but you can delete the previous one).
