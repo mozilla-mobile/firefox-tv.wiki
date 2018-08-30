@@ -36,7 +36,9 @@ Some devices support voice commands:
 - Fire TV Cube: `Alexa, <command>`
 - Other devices with microphone button: press the mic button on the remote and speak your command
 
-Official command reference: https://www.amazon.com/gp/help/customer/display.html?nodeId=GX9DCFLG2CCMHJWN
+#### Resources
+- [Official command reference (user perspective)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX9DCFLG2CCMHJWN)
+- [Voice enabling your Fire TV app reference](https://developer.amazon.com/docs/fire-tv/voice-enable-your-app-and-content.html)
 
 ### List of known voice commands
 Commands directly related to Firefox:
