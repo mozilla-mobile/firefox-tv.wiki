@@ -54,6 +54,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Tile clicked                           | action   | click                 | home_tile  | bundled/custom | |
 | Tile removed                           | action   | remove                | home_tile  | bundled/custom | |
 | Unique tiles clicked per session*      | aggregate| click                 | home_tile  | `<int>` | |
+| Menu shown by user              | action   | user_show       | menu         | |
+| Menu hidden by user              | action   | user_hide       | menu         | |
+| No menu action taken              | aggregate   | no_action_taken       | menu         | |
 
 (*) **This is broken: see [#879](https://github.com/mozilla-mobile/firefox-tv/issues/879).** For overlay hidden, we only capture cases where the user closes the overlay themselves:
 - Controller menu button is pressed
