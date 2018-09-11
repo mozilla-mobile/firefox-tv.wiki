@@ -19,6 +19,8 @@
 | [Toshiba TV]   | `AFTKMST12` | 6          |
 | [Element 4K TV]| `AFTRS`     | 5          |
 
+4K may also be known as "pendant" or "diamond" because the device is shaped like one.
+
 There is also the [Fire TV Stick (Basic Edition)][basic], which is roughly the Fire Stick Gen 2 repackaged for global audiences without the Alexa voice remote. It shares the `AFTT` device code.
 
 *Why have a quick reference? The official documentation puts each device on a separate page which makes quick comparisons difficult.*
