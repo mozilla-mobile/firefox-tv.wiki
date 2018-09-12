@@ -12,3 +12,4 @@ More information on how to use the web inspector can be found here http://utom.d
 ## Assets
 
 - Icons: https://github.com/FirefoxUX/photon-icons/tree/master/icons/android
+- Firefox Brand: https://drive.google.com/drive/folders/1o7_vp7sP0wuN5zGHwL4xTBHNhNsBsFoq
