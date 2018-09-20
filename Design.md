@@ -6,6 +6,7 @@
 - Progress Bar: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/progress-bar/index.html
 - Placeholder Animation: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/placeholder-animation/index.html
 - Pocket Video Feed: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/pocket-video-feed/index.html
+- Turbo Mode Onboarding: https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/turbo-mode-onboarding/index.html
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
 
