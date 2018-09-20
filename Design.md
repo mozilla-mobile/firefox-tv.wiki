@@ -14,3 +14,4 @@ More information on how to use the web inspector can be found here http://utom.d
 
 - Icons: https://github.com/FirefoxUX/photon-icons/tree/master/icons/android
 - Firefox Brand: https://drive.google.com/drive/folders/1o7_vp7sP0wuN5zGHwL4xTBHNhNsBsFoq
+- Turbo Mode Onboarding: https://drive.google.com/drive/folders/1KuH2QT92V1ZYxDgzDb5q0wnC89cC_awP?usp=drive_open
