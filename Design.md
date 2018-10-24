@@ -9,6 +9,7 @@
 - [Request Desktop Website](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/request-desktop-website/v1/index.html)
 - [Settings](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/settings/index.html)
 - [Turbo Mode Onboarding](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/turbo-mode-onboarding/index.html)
+- [YouTube Casting](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/youtube-casting/index.html)
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
 
