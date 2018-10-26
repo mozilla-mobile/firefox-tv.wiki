@@ -14,6 +14,8 @@
 
 ### 4.0
 - [Settings](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/settings/index.html) ([issue/#689](https://github.com/mozilla-mobile/firefox-tv/issues/689))
+- [Toolbar](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/toolbar/index.html) ([issue/#1315](https://github.com/mozilla-mobile/firefox-tv/issues/1315))
+
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
 
