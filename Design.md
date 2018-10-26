@@ -2,14 +2,18 @@
 
 ## Mocks with a web interface
 
+### 3.0
 - [Homescreen with Pocket Tile](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/homescreen-pocket-tile/index.html)
-- [Progress Bar](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/progress-bar/index.html)
 - [Placeholder Animation](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/placeholder-animation/index.html)
 - [Pocket Video Feed](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/pocket-video-feed/index.html)
+
+### 3.1
 - [Request Desktop Website](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/request-desktop-website/v1/index.html)
-- [Settings](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/settings/index.html)
 - [Turbo Mode Onboarding](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/turbo-mode-onboarding/index.html)
 - [YouTube Casting](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/youtube-casting/index.html)
+
+### 4.0
+- [Settings](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/settings/index.html)
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
 
