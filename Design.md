@@ -13,7 +13,7 @@
 - [YouTube Casting](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/youtube-casting/index.html)
 
 ### 4.0
-- [Settings](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/settings/index.html)
+- [Settings](https://firefoxux.github.io/people/aalhazwani/firefox-for-fire-tv/settings/index.html) ([issue/#689](https://github.com/mozilla-mobile/firefox-tv/issues/689))
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
 
