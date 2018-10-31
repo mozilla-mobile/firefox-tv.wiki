@@ -22,9 +22,15 @@ A typical Sentry crash report contains three categories of data: device, applica
  "datetime": "2018-03-30T23:55:03.000000Z",
 // ...
  "received": 1522454183.0,
+// ...
+"sentry.interfaces.User": {
+        "id": "android:1ee0bb6a8b063125"
+},
 ```
 
-To clarify, `id` is a unique identifier for this crash report, *not a unique identifier for the user sending the report.* We explicitly disable the ability to uniquely identify users from their crash reports.
+To clarify:
+- `id` is a unique identifier for this crash report
+- **In v3.1+ only:** `sentry.interfaces.User { id }` is a unique identifier for the user. It's used to distinguish users to determine if it's 1 user crashing 100 times or 100 users crashing 1 time each. This identifier cannot be correlated with interaction data from Telemetry
 
 ### Device Information
 
@@ -139,7 +145,7 @@ java.lang.StringIndexOutOfBoundsException: Cannot create negative-length String
 ```
 
 #### Raw data dump
-In the explanations above, some redundant fields and field considered less important were omitted for brevity. To review these omissions, [this is an example of the raw data the server receives](https://gist.github.com/mcomella/50622aef817b40a20714b8550fb19991). This is up-to-date as of March 30, 2018.
+In the explanations above, some redundant fields and field considered less important were omitted for brevity. To review these omissions, [this is an example of the raw data the server receives](https://gist.github.com/mcomella/50622aef817b40a20714b8550fb19991). This is up-to-date as of October 31, 2018.
 
 ## For developers
 For developer documentation such as how to enable Sentry in your builds, see [`SentryWrapper.kt`](https://github.com/mozilla-mobile/firefox-tv/blob/master/app/src/main/java/org/mozilla/focus/telemetry/SentryWrapper.kt) in the code base.
