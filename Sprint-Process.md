@@ -5,7 +5,7 @@ Firefox TV follows a 2-week sprint cycle.
 ### Triage - Weekly
 We triage un-prioritized issues every week.
 
-[Triage list](https://github.com/mozilla-mobile/firefox-tv/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP5)
+[Triage list](https://github.com/mozilla-mobile/firefox-tv/issues?utf8=%E2%9C%93&amp;amp;q=is%3Aopen+is%3Aissue+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP5+no%3Amilestone+-label%3Ablocked)
 
 With an ongoing LAT (see below), this time will also be used to break up LAT bugs.
 
