@@ -18,7 +18,10 @@ For non-major releases, code freeze is the second Friday (**Friday # 2**).
 
 ## Final builds
 - [ ] Draft a release, following the format of previous releases for the tag and release notes. This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.)
+* Download the `app-release-unsigned.apk` build and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
+`sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
 * To build manually, you can run `./gradlew clean assembleRelease` to build a release build, and sign the build using `tools/sign-apk.sh` for testing.
+
 
 ### Release troubleshooting
 If you need to retrigger a release build, you need to make a release tag (but you can delete the previous one).
