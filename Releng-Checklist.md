@@ -24,4 +24,4 @@ For non-major releases, code freeze is the second Friday (**Friday # 2**).
 
 
 ### Release troubleshooting
-If you need to retrigger a release build, you need to make a release tag (but you can delete the previous one).
+If you need to retrigger a release build, you need to make a release tag. Delete the tag AND release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately).
