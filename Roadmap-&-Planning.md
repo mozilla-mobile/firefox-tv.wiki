@@ -1,10 +1,12 @@
 Planning for Firefox on Amazon Devices is done using airtable. Logged in users with a mozilla.com email address can follow the links below for details on vision, upcoming projects, and feedback.
 
+# Strategic Planning
 The [Firefox for Amazon Devices Planning Base](https://airtable.com/shrNnvGIvMO4m8iwv) is the ongoing base to keep track of market feedback and prioritize high level themes & features. Relevant spreadsheets include:
 * Market feedback - a raw list of feedback coming from users. This only includes feedback with a specific problem or suggestion
 * Roadmap - a high level roadmap of features planned over the next few quarters. These items are not committed to, but planned for discussion
 * Themes - a description of the high level things we're trying to achieve in the current year
 
+# Quarterly Planning
 The [Q1 Project Tracker](https://airtable.com/shrlYf4HCoymVf8wp) includes all our planning information for the current quarter. Here's how it's broken up
 * OKRs - Describes our goals for the current quarter, and tracks the status of each
 * Features - List of the included features for the quarter. Includes links to feature briefs, designs, dependencies, and priorities
