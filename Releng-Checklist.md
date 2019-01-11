@@ -26,4 +26,4 @@ This will kick off a Taskcluster build where the unsigned apks can be downloaded
 
 
 ### Release troubleshooting
-If you need to retrigger a release build, you need to make a release tag. If you want the release to have the same branch, then you need to delete the Tag AND Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately).
+Retriggering a release build is done making a release. If you want retrigger a release, then you need to delete the old Tag AND Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately). Then just follow the steps to make a release again, as above.
