@@ -17,10 +17,12 @@ For non-major releases, code freeze is the second Friday (**Friday # 2**).
 - [ ] If there are release notes, there must be French and German translations. Contact @bbinto for strings once code-frozen. English strings can be inspired by the changelog.
 
 ## Final builds
-- [ ] Draft a release, following the format of previous releases for the tag and release notes. This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.)
-- [ ] Download the `app-release-unsigned.apk` build and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
+- [ ] Draft a release, following the format of previous releases for the tag and release notes. *The tag and branch name must be of the same version*, e.g. `releases/v4.0` must have the tag `v4.0` when creating the release.
+This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.)
+- [ ] Download the `app-release-unsigned.apk` build from the Taskcluster artifacts and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
 `sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
 * To build manually, you can run `./gradlew clean assembleRelease` to build a release build, and sign the build using `tools/sign-apk.sh` for testing.
+- [ ] Upload the unsigned (or signed) apk to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release).
 
 
 ### Release troubleshooting
