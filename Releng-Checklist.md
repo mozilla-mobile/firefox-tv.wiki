@@ -4,7 +4,7 @@ For major releases, code freeze is the second Wednesday of the sprint (**Wednesd
 For non-major releases, code freeze is the second Friday (**Friday # 2**).
 
 ## Sprint start [Monday # 1]
-- [ ] Bump app version on `master` branch (versioning follows: Major-Release.Sprint.Bugfix-LAT<version>), so 3.3.0-LAT2 for the second LAT testing the 3.3.0 release.
+- [ ] Bump app version on `master` branch (versioning follows: Major-Release.Sprint.Bugfix-LAT`<version>`), so 3.3.0-LAT2 for the second LAT testing the 3.3.0 release.
 
 ## String freeze [Wednesday # 2]
 - [ ] Export strings
