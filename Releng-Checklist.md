@@ -4,7 +4,7 @@ For major releases, code freeze is the second Wednesday of the sprint (**Wednesd
 For non-major releases, code freeze is the second Friday (**Friday # 2**).
 
 ## Sprint start [Monday # 1]
-- [ ] Bump app version on `master` branch (versioning follows: Major-Release.Sprint.Bugfix.LAT)
+- [ ] Bump app version on `master` branch (versioning follows: Major-Release.Sprint.Bugfix-LAT<version>), so 3.3.0-LAT2 for the second LAT testing the 3.3.0 release.
 
 ## String freeze [Wednesday # 2]
 - [ ] Export strings
@@ -17,7 +17,7 @@ For non-major releases, code freeze is the second Friday (**Friday # 2**).
 - [ ] If there are release notes, there must be French and German translations. Contact @bbinto for strings once code-frozen. English strings can be inspired by the changelog.
 
 ## Final builds
-- [ ] Draft a release, following the format of previous releases for the tag and release notes. *The tag, branch name, and app version must be of the same version*, e.g. `releases/v4.0` must have the tag `v4.0`, and have `versionName` 4.0 when creating the release. Otherwise, this will fail the validation task.
+- [ ] Draft a release, following the format of previous releases for the tag and release notes. *The tag, branch name, and app version must be of the same version*, e.g. `releases/v4.0` must have the tag `v4.0` (notice the **v**), and have `versionName` 4.0 when creating the release. Otherwise, this will fail the validation task.
 This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.)
 - [ ] Download the `app-release-unsigned.apk` build from the Taskcluster artifacts and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
 `sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
