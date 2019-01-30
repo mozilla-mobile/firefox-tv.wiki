@@ -10,5 +10,5 @@
 3. After the test execution, collect the test report from `firefox-tv/app/build/reports/androidTests/connected` folder.
 
 ## Using Android Studio
-1. Open firefox-tv, set the tree view to `Android Instrumented Tests`
+1. Open firefox-tv, set the tree view to `Project`
 2. Go to App -> src -> androidTest -> java, right click, and select `Run All Tests`
