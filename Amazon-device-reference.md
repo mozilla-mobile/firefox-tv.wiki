@@ -8,6 +8,11 @@
 > - Fire OS 5: Based on Android 5.1 (Lollipop, API level 22)
 > - Fire OS 6: Based on Android 7.1 (Nougat, API level 25)
 
+As far as we can tell, there are 3 main product lines:
+- Stick
+- TV
+- Cube
+
 | Device name     | Device code | OS version |
 | --------------- |:-----------:|:----------:|
 | [Stick 4K]      | `ATFMM`     | 6
@@ -20,7 +25,7 @@
 | [Toshiba TV]    | `AFTKMST12` | 6          |
 | [Element 4K TV] | `AFTRS`     | 5          |
 
-4K may also be known as "pendant" or "diamond" because the device is shaped like one.
+TV Gen 3 (4K) may also be known as "pendant" or "diamond" because the device is shaped like one.
 
 The Fire TV Stick 4K is gen 1., i.e. not the Stick Gen 3.
 
