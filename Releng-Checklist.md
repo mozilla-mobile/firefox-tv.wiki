@@ -3,8 +3,12 @@ For major releases, code freeze is the second Wednesday of the sprint (**Wednesd
 
 For non-major releases, code freeze is the second Friday (**Friday # 2**).
 
-## Sprint start [Monday # 1]
-- [ ] Bump app version on `master` branch (versioning follows: Major-Release.Sprint.Bugfix-LAT`<version>`), so 3.3.0-LAT2 for the second LAT testing the 3.3.0 release.
+### Versioning
+Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of identifiers is as follows:
+
+`LAT1`: This signifies Live App Test builds, which will be sent out to testers before a release. The number is bumped for each subsequent LAT. For example, the second LAT sent out to test the 3.3 build would be `3.3-LAT2`.
+`A`: The single alphabetical letter signifies a general population release. If we do a subsequent version-bump only release, that letter will be bumped instead of the version number. Ideally, if a version is bumped only the letter will change, but in some cases (like when there needs to be a rollback), we will also bump the version numbers.
+`RC1`: This signifies a staged-rollout, and will be released to the general population without the `RC`.
 
 ## String freeze [Wednesday # 2]
 - [ ] Export strings
