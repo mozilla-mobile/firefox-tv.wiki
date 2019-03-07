@@ -8,7 +8,7 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 
 * `LAT1`: This signifies Live App Test builds, which will be sent out to testers before a release. The number is bumped for each subsequent LAT. For example, the second LAT sent out to test the 3.3 build would be `3.3-LAT2`.
 * `A`: The single alphabetical letter signifies a general population release. If we do a subsequent version-bump only release, that letter will be bumped instead of the version number. Ideally, if a version is bumped only the letter will change, but in some cases (like when there needs to be a rollback), we will also bump the version numbers.
-* `RC`: This signifies a staged-rollout.
+* `RO`: This signifies a staged-rollout.
 
 ## String freeze [Wednesday # 2]
 - [ ] Export strings
