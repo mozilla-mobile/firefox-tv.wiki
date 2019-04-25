@@ -10,8 +10,18 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 * `A`: The single alphabetical letter signifies a general population release. If we do a subsequent version-bump only release, that letter will be bumped instead of the version number. Ideally, if a version is bumped only the letter will change, but in some cases (like when there needs to be a rollback), we will also bump the version numbers.
 * `RO`: This signifies a staged-rollout.
 
+### Android-Components Upgrades
+We upgrade our android-components version twice a sprint. The first update is on **Wednesday # 1** and the second is on **Thursday # 2**. Each upgrade will be to the latest version along with the associated GeckoView nightly version upgrade<sup>1</sup>. Both upgrades will be included in our weekly beta build (on Wednesday # 1) to be tested by QA. 
+
+<sup>1</sup> This version can be found in the a-c changelog under the Gecko link for the current release.
+
 ## String freeze [Wednesday # 2]
 - [ ] Export strings
+
+## Weekly Beta Build [Wednesday # 2]
+We release a weekly LAT on every Wednesday. The first LAT contains the latest version of android-components. This LAT will serve the purpose of testing the latest a-c upgrade for regressions. The second LAT is our normal release candidate build (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Releng-Checklist/_edit#final-builds)).
+
+- [ ] Release a beta LAT cut from master (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Releng-Checklist/_edit#final-builds) for detailed instructions)
 
 ## SUMO
 - [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
