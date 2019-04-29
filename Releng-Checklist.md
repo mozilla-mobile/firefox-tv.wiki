@@ -36,7 +36,7 @@ This will kick off a Taskcluster build where the unsigned apks can be downloaded
 - [ ] Download the `app-release-unsigned.apk` build from the Taskcluster artifacts and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
 `sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
 * To build manually, you can run `./gradlew clean assembleRelease` to build a release build, and sign the build using `tools/sign-apk.sh` for testing.
-- [ ] Upload the unsigned (or signed) apk to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release).
+- [ ] Upload the unsigned (or signed) apk to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release) ([instructions here](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html).
 
 
 ### Release troubleshooting
