@@ -88,6 +88,6 @@ However, here are the instructions if you do need to manually import strings.
 
 ## Screenshots
 
-Screenshots from the application can be produced using Fastlane and a supplied test-script. For Firefox TV, we have single common script located at [app/src/androidTest/java/org/mozilla/tv/firefox/ui/screenshots/ScreenshotTest.java](app/src/androidTest/java/org/mozilla/tv/firefox/ui/screenshots/ScreenshotTest.java)
+Screenshots from the application can be produced using Fastlane and a supplied test-script. For Firefox TV, we have a set of scripts located at [app/src/androidTest/java/org/mozilla/tv/firefox/ui/screenshots](app/src/androidTest/java/org/mozilla/tv/firefox/ui/screenshots).
 
 Run with `download-build-run-locale-screenshots.sh`
