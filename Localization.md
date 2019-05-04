@@ -11,7 +11,7 @@ Firefox for Fire TV is getting localized on [Pontoon](https://pontoon.mozilla.or
 For converting between Android XML files and Gettext PO files (to be consumed by Pontoon) we use a local, slightly modified version of [android2po](https://github.com/miracle2k/android2po) (See `tools/l10n/android2po`).
 
 ## Committing new strings
-If you're updating a new string, the string name must be changed in order for it to show up in Pontoon as a new string to translate. (Usually we just suffix with an integer, or bump the suffix if it already has one.)
+If you're updating an existing string, the string name **must** be changed in order for it to show up in Pontoon as a new string to translate. (Usually we just suffix with an integer, or bump the suffix if it already has one.)
 
 If you're replacing or deleting a string, you also need to **export** BEFORE you **import** strings again, otherwise, the previously deleted/changed strings will still be in the translations. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
 
