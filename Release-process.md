@@ -50,7 +50,7 @@ On the Monday after hard code freeze, the app should be submitted through the Am
 Throughout the rollout process, Sentry will be monitored by the QA team for any significant crashes, and they will be raised to the team as they are found.  
 _See [here](https://github.com/mozilla-mobile/firefox-tv/wiki/Crash-reporting-with-Sentry) for further information on using Sentry._
 
-On Tuesday, if no significant crashes or issue have occurred, then the staged rollout should be bumped up to 20%. On Wednesday, if the app is still stable, then rollout should increase to 100%. **Before each rollout increase, QA should provide their approval.** 
+On Tuesday, if no significant crashes or issue have occurred, then the staged rollout should be bumped up to 20%. On Wednesday, if the app is still stable, then rollout should increase to 100%. **Before each rollout increase, QA should provide their approval.**  
 _Instructions for submitting an app through the Amazon Developer Portal can be found [here](https://developer.amazon.com/docs/app-submission/submitting-apps-to-amazon-appstore.html)._
 
 ### Dot Releases
