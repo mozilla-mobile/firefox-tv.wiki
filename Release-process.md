@@ -13,7 +13,7 @@ We upgrade our android-components version twice a sprint. The first update is on
 The expectation is that strings will be ready before development on the issue begins. To leave time for localization, the Sprint Release Owner should add and export all new strings on Wednesday # 1.   
 _Instructions for exporting strings can be found [here](https://github.com/mozilla-mobile/firefox-tv/wiki/Localization#exporting-strings-for-translation)._
 
-Weekly LAT
+### Weekly LAT
 We release a LAT every Wednesday. The first LAT will be a beta release that will include two upgrades of a-c. QA will run a subset of regression tests to catch any regressions early in the process. A QA report will be provided with the results of testing at the end of the next day. 
 The second LAT is after our soft code freeze. This release candidate will go out by the end of the day and then QA will begin testing. Issues should be filed as they are found and any potential release blockers should be raised to the team as soon as possible. A summary (by email) of the testing results should be provided by the last day of the sprint.  
 _Instructions for submitting a LAT through the Amazon Developer Portal can be found [here](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html)._
