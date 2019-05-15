@@ -47,7 +47,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
   
    This will clone the l10n Firefox TV repo into the firefox-tv directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits.
 
-   The l10n strings repo will be located at `$topsrcdir/l10n-repo`. `cd` into the `l10n-repo` dir. We're now **in the l10n repo**, on a **new branch** that has been created by the script - this branch will be of the format `export-YYYY-MM-DD`.
+   The l10n strings repo will be located at `$topsrcdir/l10n-repo`. `cd` into the `l10n-repo` dir. We're now **in the l10n repo**, on a **new branch** that has been created by the script (`git branch`) - this branch will be of the format `export-YYYY-MM-DD`.
 
 
 1. Now that you're in the l10n-repo, verify that the changes made to `locales/templates/app.pot` are the strings added.
