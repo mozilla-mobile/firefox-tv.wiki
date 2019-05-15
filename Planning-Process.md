@@ -9,9 +9,9 @@
 
 See also: [Release Process](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Process) for every sprint
 
-# GitHub
+# GitHub Issues
 
-## Issues
+## Types
 
 Issues are how we track work to be considered and completed. We have three primary types of work:
 
@@ -22,12 +22,12 @@ Issues are how we track work to be considered and completed. We have three prima
 
 When a new issue is created in GitHub, an issue template prompts for the expected information to be collected and automatically applies the label.
 
-### Urgency
+## Urgency
 
 - **release blocker**: a new release or version should not be sent to the public until this is fixed (which gates fixes or features from going live)
 - **urgent**: this is time-sensitive because there is a window of opportunity, something that needs to happen first so other work can happen later, etc.
 
-### Estimation
+## Estimation
 
 Using the corresponding `size` label applied to the issue indicates the following:
 
@@ -37,14 +37,14 @@ Using the corresponding `size` label applied to the issue indicates the followin
 
 …beyond that is too big.. make it an epic or break it down perhaps?
 
-### Priorities
+## Priorities
 
 - **P1**: high frequency or impact or both, tied to business need, etc.
 - **P2**: some impact or some frequency 
 - **P3**: low impact or frequency or both
 - **P5**: certainly worth consider but we likely won't ever
 
-## Kanban
+## Kanban / Project Board
 
 We use a private [kanban board, each quarter](https://github.com/orgs/mozilla-mobile/projects/27) (internal to Mozilla) to track the team's planned, in progress, and completed work.
 
@@ -65,7 +65,7 @@ We use a private [kanban board, each quarter](https://github.com/orgs/mozilla-mo
 
 - **QA Verified**: the QA team explicitly tested and confirmed the item from the Done column and moved it here during the sprint to indicate it was accepted. Not all Done items will be tested or moved here.
 
-### Development Process
+## Development Process
 
 1. Claim an issue by assigning it to yourself, if not obvious, and consider moving it to “In Progress”
 2. [Create a Pull Request](https://github.com/mozilla-mobile/shared-docs/blob/master/android/CONTRIBUTING_code.md#creating-a-pull-request)
