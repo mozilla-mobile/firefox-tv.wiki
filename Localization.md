@@ -52,6 +52,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
    Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.
 
 1. `cd` into the `l10n-repo` dir. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist.
+
    `git remote -v`
    `git remote add <username> git@github.com:<username>/firefoxtv-l10n.git`
 
