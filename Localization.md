@@ -54,6 +54,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
 1. `cd` into the `l10n-repo` dir. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist.
 
    `git remote -v`
+
    `git remote add <username> git@github.com:<username>/firefoxtv-l10n.git`
 
 1. Push the branch to your forked repo and make a PR against the mozilla-l10n/firefoxtv-l10n repo.
