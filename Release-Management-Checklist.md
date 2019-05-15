@@ -14,9 +14,9 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 - [ ] Export strings
 
 ## Weekly Beta Build [Wednesday # 1 and # 2]
-We release a weekly LAT on every Wednesday. The first LAT contains the latest version of android-components. This LAT will serve the purpose of testing the latest a-c upgrade for regressions. The second LAT is our normal release candidate build (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Releng-Checklist/_edit#final-builds)).
+We release a weekly LAT on every Wednesday. The first LAT contains the latest version of android-components. This LAT will serve the purpose of testing the latest a-c upgrade for regressions. The second LAT is our normal release candidate build (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Management-Checklist#final-builds)).
 
-- [ ] Release a beta LAT cut from master (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Releng-Checklist/_edit#final-builds) for detailed instructions)
+- [ ] Release a beta LAT cut from master (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Management-Checklist#final-builds) for detailed instructions)
 
 ## SUMO
 - [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
