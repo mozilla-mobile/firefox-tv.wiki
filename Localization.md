@@ -45,17 +45,27 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
    sh tools/l10n/export-strings.sh
    ```  
   
-   This will clone the l10n Firefox TV repo into the firefox-tv directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at `$topsrcdir/l10n-repo`, and the new branch will be of the format `export-YYYY-MM-DD`.
+   This will clone the l10n Firefox TV repo into the firefox-tv directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits.
 
-1. Verify that the changes made to `locales/templates/app.pot` are the strings added.
+The l10n strings repo will be located at `$topsrcdir/l10n-repo`. `cd` into the `l10n-repo` dir. We're now **in the l10n repo**, on a **new branch** that has been created by the script - this branch will be of the format `export-YYYY-MM-DD`.
+
+
+1. Now that you're in the l10n-repo, verify that the changes made to `locales/templates/app.pot` are the strings added.
 
    Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.
 
-1. `cd` into the `l10n-repo` dir. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist.
-
-   `git remote -v`
+1. Now we want to push our changes. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist.
 
    `git remote add <username> git@github.com:<username>/firefoxtv-l10n.git`
+
+You can type `git remote -v` to check what your remotes are, it should look something like:
+
+```
+liuche	git@github.com:liuche/firefoxtv-l10n.git (fetch)
+liuche	git@github.com:liuche/firefoxtv-l10n.git (push)
+origin	https://github.com/mozilla-l10n/firefoxtv-l10n.git (fetch)
+origin	https://github.com/mozilla-l10n/firefoxtv-l10n.git (push)
+```
 
 1. Push the branch to your forked repo and make a PR against the mozilla-l10n/firefoxtv-l10n repo.
 
