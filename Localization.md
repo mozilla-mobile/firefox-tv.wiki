@@ -71,7 +71,7 @@ origin	https://github.com/mozilla-l10n/firefoxtv-l10n.git (push)
 
    `git push <username> <export-branch>`
     
-    Since many contributors modify the l10n files, you need to make sure to coordinate with the l10n team because a PR can go stale very quickly and result in conflicts.
+    Since many contributors modify the l10n files, you need to make sure to coordinate with the L10N team because a PR can go stale very quickly and result in conflicts. Ping the L10N team to review your PR.
 
 ## Manually importing translated strings
 
