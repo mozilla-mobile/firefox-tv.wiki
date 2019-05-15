@@ -1,4 +1,12 @@
-# For Engineers
+**You can find the latest and versioned designs online here:**  
+https://brampitoyo.github.io/people/bpitoyo/
+
+## Assets
+
+- Icons: https://github.com/FirefoxUX/photon-icons/tree/master/icons/android
+- Firefox Brand: https://drive.google.com/drive/folders/1o7_vp7sP0wuN5zGHwL4xTBHNhNsBsFoq
+- Remote button icons: https://drive.google.com/drive/folders/1crs9o7krP0cSPKJK8H0uLHIAgPdpmnA_
+- Turbo Mode Onboarding: https://drive.google.com/drive/folders/1KuH2QT92V1ZYxDgzDb5q0wnC89cC_awP?usp=drive_open
 
 ## Mocks with a web interface
 
@@ -18,10 +26,3 @@
 
 
 More information on how to use the web inspector can be found here http://utom.design/measure/how-to.html under the "Spec Viewer" section.
-
-## Assets
-
-- Icons: https://github.com/FirefoxUX/photon-icons/tree/master/icons/android
-- Firefox Brand: https://drive.google.com/drive/folders/1o7_vp7sP0wuN5zGHwL4xTBHNhNsBsFoq
-- Remote button icons: https://drive.google.com/drive/folders/1crs9o7krP0cSPKJK8H0uLHIAgPdpmnA_
-- Turbo Mode Onboarding: https://drive.google.com/drive/folders/1KuH2QT92V1ZYxDgzDb5q0wnC89cC_awP?usp=drive_open
