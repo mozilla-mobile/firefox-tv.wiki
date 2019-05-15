@@ -57,3 +57,7 @@ _Instructions for submitting an app through the Amazon Developer Portal can be f
 If there is a situation where an urgent fix (frequent crasher) is needed to be released, we will create a dot release (x.x.1). To ensure the fix gets out ASAP, this release will not have an associated LAT. The fix will be verified and a subset of regression tests will be run on a local master build. Ideally, the time from creating a PR to release will be no more than 24 hours. The **current** release owner will be responsible for all release activities.
 
 
+## Changes or Improvements
+
+This describes the current process and future improvements or ideas are gathered here:  
+https://docs.google.com/document/d/1I_pf7RhR8uC0P_jB8o5Y8teNxUuLlpKiF_FyBW9veFY/edit?usp=sharing (Private Internal Link)
