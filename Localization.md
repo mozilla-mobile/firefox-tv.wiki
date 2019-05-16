@@ -52,7 +52,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
 
 1. Now that you're in the l10n-repo, verify that the changes made to the file `locales/templates/app.pot` are the strings added.
 
-   Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.
+   *Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.*
 
 1. Now we want to push our changes. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist.
 
@@ -71,7 +71,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
 
    `git push <username> <export-branch>`
     
-    Since many contributors modify the l10n files, you need to make sure to coordinate with the L10N team because a PR can go stale very quickly and result in conflicts. Ping the L10N team to review your PR.
+1. Since many contributors modify the l10n files, you need to make sure to coordinate with the L10N team because a PR can go stale very quickly and result in conflicts. Ping the L10N team to review your PR.
 
 ## Manually importing translated strings
 
