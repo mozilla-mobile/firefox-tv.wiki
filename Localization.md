@@ -50,7 +50,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
    The l10n strings repo will be located at `$topsrcdir/l10n-repo`. `cd` into the `l10n-repo` dir. We're now **in the l10n repo**, on a **new branch** that has been created by the script - this branch will be of the format `export-YYYY-MM-DD` (`git branch` to check this).
 
 
-1. Now that you're in the l10n-repo, verify that the changes made to `locales/templates/app.pot` are the strings added.
+1. Now that you're in the l10n-repo, verify that the changes made to the file `locales/templates/app.pot` are the strings added.
 
    Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.
 
