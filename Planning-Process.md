@@ -3,6 +3,7 @@
 - **Standup**: [whole team] what I did, what I'm doing, what I need/blocked on. team discussion ([internal Mozilla doc](https://docs.google.com/document/d/1s8LmvD4rhUuXb6CzAxmkVs8YsaQ-8PJlErn-LJv_1as/edit#))
 - **Triage**: [whole team] classify bug/chore/feature from GitHub, urgent or not? So PO can promote to sprint
 - **Grooming**: [product owner + lead + optional] leads decide what's important for the sprint and break it out more
+- **Pre-Sprint Technical Risk**: [lead/rotating] after Grooming, 1-2 people go through the items prioritized to go into sprint and hash requirement details (or add questions to be resolved and @mentions)
 - **Review**: [whole team] demos and explanations of what was completed, ready for release?
 - **Retrospective**: [whole team] what went well, learned, puzzled? what actions should we consider? ([internal Mozilla doc](https://docs.google.com/document/d/10JDhWU4Ls95ms5TXyZzNagcRZ-KBDQWjuilt_yhn-x0/edit#))
 - **Planning**: [whole team] tickets are ready to go, estimates provided, eng advocates, commit to next sprint
