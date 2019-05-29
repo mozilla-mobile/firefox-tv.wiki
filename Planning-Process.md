@@ -30,7 +30,7 @@ When a new issue is created in GitHub, an issue template prompts for the expecte
 
 ## Estimation
 
-Using the corresponding `size` label applied to the issue indicates the following:
+Using the corresponding `size` label applied to the issue indicates the following (include review time):
 
 - **S**: 1 pt = 1 day = 6 - 8 hours
 - **M**: 3 pts = 2-3 days = 12 - 18 hours
