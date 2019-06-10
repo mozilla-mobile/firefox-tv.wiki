@@ -7,9 +7,6 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 * `A`: The single alphabetical letter signifies a general population release. If we do a subsequent version-bump only release, that letter will be bumped instead of the version number. Ideally, if a version is bumped only the letter will change, but in some cases (like when there needs to be a rollback), we will also bump the version numbers.
 * `RO`: This signifies a staged-rollout.
 
-## String freeze [Wednesday # 1]
-- [ ] Export strings
-
 ## Weekly Beta Build [Wednesday # 1 and # 2]
 We release a weekly LAT on every Wednesday. The first LAT contains the latest version of android-components. This LAT will serve the purpose of testing the latest a-c upgrade for regressions. The second LAT is our normal release candidate build (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Management-Checklist#final-builds)).
 
