@@ -1,16 +1,17 @@
-_The release owner for each sprint is expected to address each item in a checklist ([example](https://github.com/mozilla-mobile/firefox-tv/issues/2338)): this document is intended to provide elaborations on each of these tasks where appropriate. The canonical release process is available [in the GitHub issue templates.](https://github.com/mozilla-mobile/firefox-tv/blob/master/.github/ISSUE_TEMPLATE/---relman-checklist.md)_
+_The release owner for each sprint is expected to address each item in a checklist ([example](https://github.com/mozilla-mobile/firefox-tv/issues/2338)): this document is intended to provide elaborations on each of these tasks where appropriate. The canonical release process per sprint is available [in the GitHub issue templates.](https://github.com/mozilla-mobile/firefox-tv/blob/master/.github/ISSUE_TEMPLATE/---relman-checklist.md)_
 
-## Versioning
+## Builds
+During a sprint, we release three builds:
+- LAT1 is intended to test our a-c upgrade
+- LAT2 is intended to test the code we intend to release (occurs after soft code freeze)
+- The final build is intended to be released to users
+
+### Versioning
 Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of identifiers is as follows:
 
 * `LAT1`: This signifies Live App Test builds, which will be sent out to testers before a release. The number is bumped for each subsequent LAT. For example, the second LAT sent out to test the 3.3 build would be `3.3-LAT2`.
 * `A`: The single alphabetical letter signifies a general population release. If we do a subsequent version-bump only release, that letter will be bumped instead of the version number. Ideally, if a version is bumped only the letter will change, but in some cases (like when there needs to be a rollback), we will also bump the version numbers.
 * `RO`: This signifies a staged-rollout.
-
-## Weekly Beta Build [Wednesday # 1 and # 2]
-We release a weekly LAT on every Wednesday. The first LAT contains the latest version of android-components. This LAT will serve the purpose of testing the latest a-c upgrade for regressions. The second LAT is our normal release candidate build (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Management-Checklist#final-builds)).
-
-- [ ] Release a beta LAT cut from master (see [Final Builds](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Management-Checklist#final-builds) for detailed instructions)
 
 ## SUMO
 - [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
