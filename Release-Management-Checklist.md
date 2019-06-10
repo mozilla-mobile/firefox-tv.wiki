@@ -13,10 +13,6 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 * `A`: The single alphabetical letter signifies a general population release. If we do a subsequent version-bump only release, that letter will be bumped instead of the version number. Ideally, if a version is bumped only the letter will change, but in some cases (like when there needs to be a rollback), we will also bump the version numbers.
 * `RO`: This signifies a staged-rollout.
 
-## SUMO
-**TODO: we don't have checklist items for SUMO in our release process: should we be doing something here?**
-- [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
-
 ## Final builds
 To create a release (or LAT) build:
 - Update the app version. Notice that some of the version names have "v" and some do not.
