@@ -38,3 +38,18 @@ This will kick off a Taskcluster build where the unsigned apks can be downloaded
 Retriggering a release build is done making a release. If you want retrigger a release, then you need to delete the old Tag AND Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately). Then just follow the steps to make a release again, as above.
 
 ### Release announcement emails
+When publishing each build, the release owner should send an email to notify the team. All emails for a single release should be in the same thread titled, **"FFTV vX.X release"**. The release owner can use the email template below.
+
+#### Template
+> Hi all,
+>
+> I just pushed vX.X-LATX. The major changes included are:
+>
+> - ...
+>
+> As a reminder:
+> - LAT1 is intended to test our a-c upgrade
+> - LAT2 is intended to test the code we intend to release (occurs after soft code freeze)
+> - The final build is intended to be released to users
+>
+> Thanks,
