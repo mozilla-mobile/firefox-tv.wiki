@@ -23,8 +23,8 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
  
    Set up a virtualenv for running all these scripts in. (You'll need to have `virtualenv` installed from Brew or `pip`.) 
    ```shell
-   virtualenv -p python2.7 <new_env>
-   source <new_env>/bin/activate
+   virtualenv -p python2.7 venv # creates ./venv/ dir
+   source venv/bin/activate
    ```  
    
    Remember to exit the virtualenv when you've finished with everything.  
@@ -39,6 +39,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
    ```
 
 ## Exporting strings for translation
+1. Activate your virtualenv: `source venv/bin/activate`. If you haven't set up your virtualenv yet, see Setup instructions above.
 
 1. In your `firefox-tv/` repo, export the string changes into a branch against the firefoxtv-l10n repo.
    ```shell
@@ -54,7 +55,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
 
    *Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.*
 
-1. Now we want to push our changes. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist.
+1. Now we want to push our changes. Add your fork of [firefoxtv-l10n repo](https://github.com/mozilla-l10n/firefoxtv-l10n) as a remote if it doesn't already exist. Note that `origin` _must_ refer to the upstream `mozilla-l10n` repository.
 
    `git remote add <username> git@github.com:<username>/firefoxtv-l10n.git`
 
