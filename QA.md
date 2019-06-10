@@ -31,3 +31,5 @@ To make testing the Pocket background fetch easier, we have exposed a way to set
 The important flag here is `qaFetchDelaySeconds`, which is the number of seconds from now that you want the fetch to happen.
 
 When you run this command, **the specified fetch will only happen once**. This ensures that we do not accidentally leave this build installed and end up spamming the server. The next time you open the app, it will return to the regular production fetch schedule. This means that everytime you want a customized delay, you need to open the app with this command. Another thing to note is that Pocket only updates their videos every 6 hours currently, so the content will not change every time you fetch. If you uninstall the app, you will see the default videos, and then can test fetching the new content.
+
+This functionality was added in [#2325](https://github.com/mozilla-mobile/firefox-tv/issues/2325).
