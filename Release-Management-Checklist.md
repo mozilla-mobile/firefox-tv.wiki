@@ -1,3 +1,5 @@
+_The release owner for each sprint is expected to address each item in a checklist ([example](https://github.com/mozilla-mobile/firefox-tv/issues/2338)): this document is intended to provide elaborations on each of these tasks where appropriate. The canonical release process is available [in the GitHub issue templates.](https://github.com/mozilla-mobile/firefox-tv/blob/master/.github/ISSUE_TEMPLATE/---relman-checklist.md)_
+
 ## Overview
 For major releases, code freeze is the second Wednesday of the sprint (**Wednesday # 2**), followed by two days of UX polish.
 
