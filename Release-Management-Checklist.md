@@ -27,7 +27,7 @@ We release a weekly LAT on every Wednesday. The first LAT contains the latest ve
 
 ## Final builds
 - [ ] Draft a release, following the format of previous releases for the git tag and release notes. *The git tag, branch name, and app version must be of the same version*, e.g. `releases/v4.0` must have the git tag `v4.0` (notice the **v**), and have `versionName` 4.0 when creating the release. Otherwise, this will fail the validation task.
-This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.)
+This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.). The builds from Taskcluster can be found by going to the firefox-tv github homepage, checking out your git tag, clicking "Commits", and clicking the CI green check or red X for the tagged commit. The dropdown should show, "Taskcluster (release)". If you select this, you can download the release build from the Taskcluster artifacts.
   - Don't forget to push your new git tag upstream: `git push --tags`.
 - [ ] Download the `app-release-unsigned.apk` build from the Taskcluster artifacts and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
 `sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
