@@ -17,10 +17,6 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 **TODO: we don't have checklist items for SUMO in our release process: should we be doing something here?**
 - [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
 
-## Release notes
-- [ ] Update the CHANGELOG: glance over the changelog to see if any major features are missing and add the new release header (don't forget to add the diff links at the bottom).
-- [ ] If there are release notes, there must be French and German translations. Contact @bbinto for strings once code-frozen. English strings can be inspired by the changelog.
-
 ## Final builds
 - [ ] Draft a release, following the format of previous releases for the git tag and release notes. *The git tag, branch name, and app version must be of the same version*, e.g. `releases/v4.0` must have the git tag `v4.0` (notice the **v**), and have `versionName` 4.0 when creating the release. Otherwise, this will fail the validation task.
 This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.). The builds from Taskcluster can be found by going to the firefox-tv github homepage, checking out your git tag, clicking "Commits", and clicking the CI green check or red X for the tagged commit. The dropdown should show, "Taskcluster (release)". If you select this, you can download the release build from the Taskcluster artifacts.
