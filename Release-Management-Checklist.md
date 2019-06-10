@@ -43,10 +43,10 @@ The builds from Taskcluster can be found by going to the firefox-tv github homep
 ### Local release builds
 All release builds intended for production should be built on Taskcluster: see instructions above. However, if you ever need to build a release build locally, see the project README.md.
 
-### Release announcement emails
+## Release announcement emails
 When publishing each build, the release owner should send an email to notify the team. All emails for a single release should be in the same thread titled, **"FFTV vX.X release"**. The release owner can use the email template below.
 
-#### Template
+### Template
 > Hi all,
 >
 > I just pushed vX.X-LATX. The major changes included are:
