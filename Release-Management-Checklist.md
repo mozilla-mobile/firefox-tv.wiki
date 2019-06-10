@@ -24,6 +24,7 @@ To create a release (or LAT) build:
   - Create a branch for your release (e.g. named `releases/v3.10-LAT1`) and push it upstream.
   - Create a git tag for your release (e.g. named `v3.10-LAT1`) and push it upstream (i.e. `git push --tags`)
 - On GitHub, draft a GitHub Release for your git tag, which will start a release build on Taskcluster. **Important: the app version, git tag, and branch name must all be the same version** or the validation task will fail.
+  - If you need to retrigger the release build task then delete both the git tag _and_ GitHub Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately). Then repeat the steps above to make a release again.
 - Download the `app-release-unsigned.apk` build from Taskcluster artifacts. See "Downloading builds from Taskcluster" for instructions on how to download the build.
   - These builds will include the necessary API keys
   - If the task is failing, you may need to edit `.taskclaster.yml` to fix the task.
@@ -41,9 +42,6 @@ The builds from Taskcluster can be found by going to the firefox-tv github homep
 
 ### Local release builds
 All release builds intended for production should be built on Taskcluster: see instructions above. However, if you ever need to build a release build locally, see the project README.md.
-
-### Release troubleshooting
-Retriggering a release build is done making a release. If you want retrigger a release, then you need to delete the old Tag AND Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately). Then just follow the steps to make a release again, as above.
 
 ### Release announcement emails
 When publishing each build, the release owner should send an email to notify the team. All emails for a single release should be in the same thread titled, **"FFTV vX.X release"**. The release owner can use the email template below.
