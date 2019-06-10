@@ -36,9 +36,15 @@ To create a release (or LAT) build:
 - Upload the unsigned (or signed) APK to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release) ([instructions here](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html)).
 
 ### Downloading builds from Taskcluster
-TODO: this section
+- Go to [the firefox-tv GitHub homepage](https://github.com/mozilla-mobile/firefox-tv)
+- Click the "Branch:" dropdown and select the git tag for your release (e.g. `v3.10`)
+- Click Commits (just above the "Branch:" dropdown)
+- On the tagged commit (it should be the topmost one; if not, there may be a problem), click the CI icon (green check or red X)
+- In the dropdown, you should see "Taskcluster (release)". When that task completes, click "details" next to that item. See screenshot below:
 
-The builds from Taskcluster can be found by going to the firefox-tv github homepage, checking out your git tag, clicking "Commits", and clicking the CI green check or red X for the tagged commit. The dropdown should show, "Taskcluster (release)". If you select this, you can download the release build from the Taskcluster artifacts
+![Screenshot](https://i.imgur.com/ImEqD1Y.png)
+
+- Select the single task, click the "Run artifacts" tab, and download the unsigned build.
 
 ### Local release builds
 All release builds intended for production should be built on Taskcluster: see instructions above. However, if you ever need to build a release build locally, see the project README.md.
