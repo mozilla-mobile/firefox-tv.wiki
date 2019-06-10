@@ -39,7 +39,7 @@ Here is the [punctuation guide](https://design.firefox.com/photon/copy/punctuati
    ```
 
 ## Exporting strings for translation
-1. Activate your virtualenv: `source venv/bin/activate`. If you haven't set up your virtualenv yet, see Setup instructions above.
+1. Activate your virtualenv: `source venv/bin/activate`. If you haven't set up your virtualenv yet, see Setup instructions above. If you run the export without activating your virtualenv, **it will silently fail** (i.e. they'll create a PR but it will be incorrect).
 
 1. In your `firefox-tv/` repo, export the string changes into a branch against the firefoxtv-l10n repo.
    ```shell
