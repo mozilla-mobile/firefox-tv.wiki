@@ -18,15 +18,29 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 - [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
 
 ## Final builds
-- [ ] Draft a release, following the format of previous releases for the git tag and release notes. *The git tag, branch name, and app version must be of the same version*, e.g. `releases/v4.0` must have the git tag `v4.0` (notice the **v**), and have `versionName` 4.0 when creating the release. Otherwise, this will fail the validation task.
-This will kick off a Taskcluster build where the unsigned apks can be downloaded (these builds will include the necessary API keys). (If this is failing, see `.taskclaster.yml` to fix the task.). The builds from Taskcluster can be found by going to the firefox-tv github homepage, checking out your git tag, clicking "Commits", and clicking the CI green check or red X for the tagged commit. The dropdown should show, "Taskcluster (release)". If you select this, you can download the release build from the Taskcluster artifacts.
-  - Don't forget to push your new git tag upstream: `git push --tags`.
-- [ ] Download the `app-release-unsigned.apk` build from the Taskcluster artifacts and sign it locally with a debug key and do some smoke tests. There's a rough signing script in `tools/sign_apk.sh` that can be run with:
+To create a release (or LAT) build:
+- Update the app version. Notice that some of the version names have "v" and some do not.
+  - Ensure the `app/build.gradle` version has been bumped (e.g. `3.10-LAT1`)
+  - Create a branch for your release (e.g. named `releases/v3.10-LAT1`) and push it upstream.
+  - Create a git tag for your release (e.g. named `v3.10-LAT1`) and push it upstream (i.e. `git push --tags`)
+- On GitHub, draft a GitHub Release for your git tag, which will start a release build on Taskcluster. **Important: the app version, git tag, and branch name must all be the same version** or the validation task will fail.
+- Download the `app-release-unsigned.apk` build from Taskcluster artifacts. See "Downloading builds from Taskcluster" for instructions on how to download the build.
+  - These builds will include the necessary API keys
+  - If the task is failing, you may need to edit `.taskclaster.yml` to fix the task.
+- Smoke test: sign the build locally (otherwise you can't install it on device) with a debug key and smoke test it.
+  - There's a rough signing script in `tools/sign_apk.sh` that can be run with:
 `sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
-  - The default Android debug keystore can be found at `~/.android/debug.keystore`. The store/key password is "android".
-* To build manually, you can run `./gradlew clean assembleRelease` to build a release build, and sign the build using `tools/sign-apk.sh` for testing.
-- [ ] Upload the unsigned (or signed) apk to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release) ([instructions here](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html)).
+  - The default Android debug keys can be found at `~/.android/debug.keystore`. The store/key password is "android".
+- Upload the signed APK to your GitHub release & update the release notes (e.g. from the CHANGELOG). These builds are used by QA to bisect and are not intended for users.
+- Upload the unsigned (or signed) APK to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release) ([instructions here](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html)).
 
+### Downloading builds from Taskcluster
+TODO: this section
+
+The builds from Taskcluster can be found by going to the firefox-tv github homepage, checking out your git tag, clicking "Commits", and clicking the CI green check or red X for the tagged commit. The dropdown should show, "Taskcluster (release)". If you select this, you can download the release build from the Taskcluster artifacts
+
+### Local release builds
+All release builds intended for production should be built on Taskcluster: see instructions above. However, if you ever need to build a release build locally, see the project README.md.
 
 ### Release troubleshooting
 Retriggering a release build is done making a release. If you want retrigger a release, then you need to delete the old Tag AND Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately). Then just follow the steps to make a release again, as above.
