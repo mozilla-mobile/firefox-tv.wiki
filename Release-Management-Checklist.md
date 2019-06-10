@@ -14,6 +14,7 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 * `RO`: This signifies a staged-rollout.
 
 ## SUMO
+**TODO: we don't have checklist items for SUMO in our release process: should we be doing something here?**
 - [ ] [File a bug for SUMO](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.mozilla.org&component=Knowledge+Base+Content) and include screenshots for feature. Alternatively, assign someone from SUMO to the bug and @mention them.
 
 ## Release notes
