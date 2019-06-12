@@ -16,7 +16,7 @@ Our versioning is **Major**.**Minor**.**Bugfix**-**Identifier**. The use of iden
 ## Final builds
 To create a release (or LAT) build:
 - Update the app version. Notice that some of the version names have "v" and some do not.
-  - Ensure the `app/build.gradle` version has been bumped (e.g. `3.10-LAT1`)
+  - Ensure the `app/build.gradle` `versionName` field has been bumped (e.g. `3.10-LAT1`)
   - Create a branch for your release (e.g. named `releases/v3.10-LAT1`) and push it upstream.
   - Create a git tag for your release (e.g. named `v3.10-LAT1`) and push it upstream (i.e. `git push --tags`)
 - On GitHub, draft a GitHub Release for your git tag, which will start a release build on Taskcluster. **Important: the app version, git tag, and branch name must all be the same version** or the validation task will fail.
