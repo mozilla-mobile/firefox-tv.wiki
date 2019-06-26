@@ -1,7 +1,7 @@
 # Sprint Routines
 
 - **Standup**: [whole team] what I did, what I'm doing, what I need/blocked on. team discussion ([internal Mozilla doc](https://docs.google.com/document/d/1s8LmvD4rhUuXb6CzAxmkVs8YsaQ-8PJlErn-LJv_1as/edit#))
-- **Triage**: [whole team] classify bug/chore/feature from GitHub, urgent or not? So PO can promote to sprint
+- **[Triage](https://github.com/mozilla-mobile/firefox-tv/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP5+no%3Amilestone)**: [whole team] classify bug/chore/feature from GitHub, urgent or not? So PO can promote to sprint
 - **Grooming**: [product owner + lead + optional] leads decide what's important for the sprint and break it out more
 - **Pre-Sprint Technical Risk**: [lead/rotating] after Grooming, 1-2 people go through the items prioritized to go into sprint and hash out requirement details (or add questions to be resolved and @mentions)
 - **Review**: [whole team] demos and explanations of what was completed, ready for release?
