@@ -6,7 +6,7 @@ We run A/B tests in FFTV, but in testing we want the ability to launch the FFTV 
 
 FFTV can be started from commandline with experiment branches specified (with some sample experiments included):
 
-`adb shell am start -n org.mozilla.tv.firefox/org.mozilla.tv.firefox.MainActivity -a android.intent.action.MAIN --esa qaActiveExperiments TvGuideChannels-2195:A,HintBar-2011:B`
+`adb shell am start -n org.mozilla.tv.firefox/org.mozilla.tv.firefox.MainActivity -a android.intent.action.MAIN --esa qaActiveExperiments TvGuideChannels-2195:B,HintBar-2011:A`
 
 Experiment input is of the format (and the list must be comma-separated, no spaces):
 `experimentName:branch`
