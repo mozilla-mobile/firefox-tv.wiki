@@ -57,4 +57,5 @@ This functionality was added in [#2418](https://github.com/mozilla-mobile/firefo
 
 ## Making GV builds
 To build: `./gradlew assemblegeckodebug`
+
 And the output will be: `app/build/outputs/apk/gecko/debug/app-gecko-debug.apk`
