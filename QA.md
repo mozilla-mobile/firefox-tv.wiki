@@ -54,3 +54,7 @@ This will change only the locale of the application, not the actual device. Exit
 Note: If there are any calls to get the current locale before the intent is processed, there may be odd behavior from decisions made before the new locale is set.
 
 This functionality was added in [#2418](https://github.com/mozilla-mobile/firefox-tv/issues/2418).
+
+## Making GV builds
+To build: `./gradlew assemblegeckodebug`
+And the output will be: `app/build/outputs/apk/gecko/debug/app-gecko-debug.apk`
