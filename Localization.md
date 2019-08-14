@@ -1,4 +1,4 @@
-For localization, Fire TV uses the [android-l10n](https://github.com/mozilla-l10n/android-l10n) system.
+For localization, Fire TV uses the [android-l10n](https://github.com/mozilla-l10n/android-l10n) system. For current translation status, see [the Fire TV project on Pontoon](https://pontoon.mozilla.org/projects/android-l10n/tags/fire-tv/).
 
 ## Committing new strings
 If you're updating an existing string, the string name **must** be changed in order for it to show up as a new string to translate. (Usually we just suffix with an integer, or bump the suffix if it already has one.)
