@@ -18,7 +18,7 @@ Each product line is represented in a separate table.
 ### Mid-range (4K)
 | Device name     | Device code | OS version |
 | --------------- |:-----------:|:----------:|
-| [Stick 4K]      | `ATFMM`     | 6          |
+| [Stick 4K]      | `AFTMM`     | 6          |
 | [TV Gen 3 (4K)] | `AFTN`      | 6          |
 | [TV Gen 2]      | `AFTS`      | 5          |
 | [TV Gen 1]      | `AFTB`      | 5          |
@@ -37,8 +37,11 @@ There is also the [Fire TV Stick (Basic Edition)][basic], which is roughly the F
 ### Embedded into TVs
 | Device name     | Device code | OS version |
 | --------------- |:-----------:|:----------:|
-| [Toshiba TV]    | `AFTKMST12` | 6          |
+| [Toshiba 4K TV] | `AFTKMST12` | 6          |
+| [Toshiba HD TV] | `AFTBAMR311`| 6          |
 | [Element 4K TV] | `AFTRS`     | 5          |
+| [Insignia 4K TV]| `AFTJMST12` | 6          |
+| [Insignia HD TV]| `AFTEAMR311`| 6          |
 
 *Why have a quick reference? The official documentation puts each device on a separate page which makes quick comparisons difficult.*
 
@@ -49,6 +52,9 @@ There is also the [Fire TV Stick (Basic Edition)][basic], which is roughly the F
 [TV Gen 1]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftvgen1
 [Stick Gen 2]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftvstickgen2
 [Stick Gen 1]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftvstickgen1
-[Toshiba TV]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftveditiontoshiba4k
+[Toshiba 4K TV]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftveditiontoshiba4k
+[Toshiba HD TV]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftveditiontoshibahd
 [Element 4K TV]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftveditionelement
 [basic]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftvstickbasicedition
+[Insignia 4K TV]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftveditioninsignia4k
+[Insignia HD TV]: https://developer.amazon.com/docs/fire-tv/device-specifications.html?v=ftveditioninsigniahd
