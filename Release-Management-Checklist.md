@@ -21,15 +21,13 @@ To create a release (or LAT) build:
   - Create a git tag for your release (e.g. named `v3.10-LAT1`) and push it upstream (i.e. `git push --tags`)
 - On GitHub, draft a GitHub Release for your git tag, which will start a release build on Taskcluster. **Important: the app version, git tag, and branch name must all be the same version** or the validation task will fail.
   - If you need to retrigger the release build task then delete both the git tag _and_ GitHub Release (the GitHub UI is a little confusing for this, but after you delete a release, the tag remains and you need to click it to delete it separately). Then repeat the steps above to make a release again.
-- Download the `app-release-unsigned.apk` build from Taskcluster artifacts. See ["Downloading builds from Taskcluster"](https://github.com/mozilla-mobile/firefox-tv/wiki/Release-Management-Checklist#downloading-builds-from-taskcluster) below for instructions on how to download the build.
-  - These builds will include the necessary API keys
-  - If the task is failing, you may need to edit `.taskclaster.yml` to fix the task.
-- Smoke test: sign the build locally (otherwise you can't install it on device) with a debug key and smoke test it.
-  - There's a rough signing script in `tools/sign_apk.sh` that can be run with:
-`sh tools/sign_apk.sh <path-to-unsigned-apk> <path-to-signing-keys>`
-  - The default Android debug keys can be found at `~/.android/debug.keystore`. The store/key password is "android".
+- Once the the release automation has finished, `firefox-tv@mozilla.com` will receive an email.
+  - This build will include the necessary API keys
+  - If the task is failing, you may need to talk to Release Engineering in the `#releaseduty-mobile` channel on slack.
+- Smoke test: download the signed APK as linked from the email and smoke test it.
 - Upload the signed APK to your GitHub release & update the release notes (e.g. from the CHANGELOG). These builds are used by QA to bisect and are not intended for users.
-- Upload the unsigned (or signed) APK to the Amazon Developers page as a LAT for QA to test (and this can later be turned into a release) ([instructions here](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html)).
+- If this is a regular release, automation will create an "upcoming release" on the Amazon Developer's page. Otherwise, if this is an LAT release, you'll need to [upload the APK manually](https://developer.amazon.com/docs/app-testing/live-app-testing-getting-started.html).
+  - LAT releases are used so QA can test upcoming releases before they go to the public.
 
 ### Downloading builds from Taskcluster
 - Go to [the firefox-tv GitHub homepage](https://github.com/mozilla-mobile/firefox-tv)
